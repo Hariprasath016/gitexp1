@@ -1,0 +1,25 @@
+pipeline{
+    agentany
+    stages{
+        stage('Build'){
+            steps{
+                echo'Building...'
+            }
+        }
+        stages{
+            stage('Test'){
+                steps{
+                    echo'Testing...'
+                }
+            }
+            stages{
+                stage('deploy'){
+                    steps{
+                        echo'Deploying...'
+                    }
+                }
+            }
+        }
+        
+    }
+}
